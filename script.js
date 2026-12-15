@@ -1165,8 +1165,6 @@ function getAbout() {
             <span>Health Informatics & Analytics Club (HIAC), University of North Florida</span>
             <p>Team Player and conducted some interactive events for the club.</p>
             </div>
-            </div>
-            <div class="timeline">
             <div class="timeline-item">
             <strong>Marketing Chair</strong>
             <span>Health Informatics & Analytics Club (HIAC), University of North Florida</span>
