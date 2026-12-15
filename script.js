@@ -1164,6 +1164,7 @@ function getAbout() {
             <strong>President</strong>
             <span>Health Informatics & Analytics Club (HIAC), University of North Florida</span>
             <p>Team Player and conducted some interactive events for the club</p>
+            
             <strong>Marketing Chair</strong>
             <span>Health Informatics & Analytics Club (HIAC), University of North Florida</span>
             <p>Lead marketing and digital outreach for healthcare informatics events, guest lectures, and student engagement activities.</p>
