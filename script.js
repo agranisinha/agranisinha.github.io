@@ -1161,6 +1161,13 @@ function getAbout() {
         <h3 class="section-title">LEADERSHIP & INITIATIVES</h3>
         <div class="timeline">
           <div class="timeline-item">
+            <strong>President</strong>
+            <span>Health Informatics & Analytics Club (HIAC), University of North Florida</span>
+            <p>Team Player and conducted some interactive events for the club</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
             <strong>Marketing Chair</strong>
             <span>Health Informatics & Analytics Club (HIAC), University of North Florida</span>
             <p>Lead marketing and digital outreach for healthcare informatics events, guest lectures, and student engagement activities.</p>
