@@ -851,7 +851,7 @@ if (window.innerWidth <= 768) {
   window.clearTerminal = clearTerminal;
 
   function downloadResume() {
-    window.open("docs/Agrani Sinha Resume copy.pdf", "_blank");
+    window.open("assets/images/Agrani Sinha Resume.pdf", "_blank");
   }
 
   function toggleFullscreen() {
