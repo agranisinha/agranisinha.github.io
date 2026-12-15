@@ -851,7 +851,7 @@ if (window.innerWidth <= 768) {
   window.clearTerminal = clearTerminal;
 
   function downloadResume() {
-    window.open("assets/images/Agrani Sinha Resume.pdf", "_blank");
+    window.open("Agrani Sinha Resume.pdf", "_blank");
   }
 
   function toggleFullscreen() {
@@ -1308,7 +1308,7 @@ function getResume() {
       <div class="about-card">
         <p>Open my latest resume for the complete professional record.</p>
         <div class="home-buttons">
-          <button onclick="window.open('assets/images/Agrani Sinha Resume.pdf', '_blank')">📄 Open Resume</button>
+          <button onclick="window.open('Agrani Sinha Resume.pdf', '_blank')">📄 Open Resume</button>
         </div>
       </div>
     </div>
