@@ -1146,7 +1146,7 @@ function getAbout() {
         <div class="timeline">
           <div class="timeline-item">
             <strong>University of North Florida</strong>
-            <span>Jacksonville, FL • 2025 – Present</span>
+            <span>Jacksonville, FL • 2025 – 2026</span>
             <p>M.S. in Health Informatics</p>
           </div>
           <div class="timeline-item">
